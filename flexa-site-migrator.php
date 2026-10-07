@@ -446,7 +446,14 @@ new Plugin();
 // Deactivation feedback survey (Plugins screen only, best-effort, never blocks
 // deactivation). Booted independently of the main Plugin class and any admin
 // screen guard so it works regardless of which page the user deactivates from.
-Deactivation_Survey::boot();
+//
+// Two steps, and the split matters. preload() runs now, at file-load time,
+// because the SDK is a single global class shared by every Flexa plugin on the
+// site and its loader picks the newest bundled copy at `plugins_loaded`: a copy
+// offered later than that has already lost the vote. boot() then hands this
+// product's config to whichever copy won, so it has to wait for that same hook.
+Deactivation_Survey::preload();
+add_action( 'plugins_loaded', array( Deactivation_Survey::class, 'boot' ) );
 
 // Create the package directory and deny all direct web access to it on activation.
 register_activation_hook( __FILE__, array( Package::class, 'secure_storage_dir' ) );
