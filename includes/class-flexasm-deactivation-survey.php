@@ -19,6 +19,12 @@ final class Deactivation_Survey {
 	/** Central platform base URL (no trailing slash). */
 	const API_URL = 'https://product-intelligence.flexacommerce.com';
 
+
+	/**
+	 * Where the modal's "Get help" link points. One address for every Flexa
+	 * plugin, so the link means the same thing wherever a user meets it.
+	 */
+	const SUPPORT_URL = 'https://flexacommerce.com/support';
 	/**
 	 * Put this plugin's copy of the SDK on the ballot.
 	 *
@@ -62,6 +68,7 @@ final class Deactivation_Survey {
 					'version'     => FLEXASM_VERSION,
 					'plugin_file' => plugin_basename( FLEXASM_PATH . 'flexa-site-migrator.php' ),
 					'api_url'     => self::API_URL,
+					'support_url' => self::SUPPORT_URL,
 				)
 			)
 		);
