@@ -4,7 +4,7 @@ Tags: migration, staging, clone, backup, duplicate
 Requires at least: 6.2
 Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -95,6 +95,11 @@ Service terms and privacy policy: https://flexacommerce.com/pages/terms and http
 
 == Changelog ==
 
+= 1.1.1 =
+* Tested with WordPress 7.2.
+* Improvement: when several Flexa plugins are active, the deactivation survey now loads from the newest bundled copy of its library instead of whichever plugin loaded first. The bundled library is updated to 1.1.0.
+* The deactivation survey's "Get help" link now points to flexacommerce.com/support.
+
 = 1.1.0 =
 * New: an optional deactivation feedback survey. If you deactivate the plugin, a short survey asks why, so we know what to improve. It is entirely optional, admin-only, and never blocks or delays deactivation. See the External services section for exactly what is sent and how to turn it off.
 
@@ -148,6 +153,9 @@ Service terms and privacy policy: https://flexacommerce.com/pages/terms and http
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.1.1 =
+Tested with WordPress 7.2, plus small fixes to the deactivation survey: it loads alongside other Flexa plugins more reliably and links to the support page.
 
 = 1.1.0 =
 Adds an optional, admin-only deactivation feedback survey. It never blocks deactivation and can be turned off with a filter. See the External services section for what is sent.

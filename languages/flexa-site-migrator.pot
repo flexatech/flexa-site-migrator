@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Flexa Site Migrator - Migration & Staging 1.1.0\n"
+"Project-Id-Version: Flexa Site Migrator - Migration & Staging 1.1.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/flexa-site-migrator\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-20T12:21:06+00:00\n"
+"POT-Creation-Date: 2026-11-30T10:04:03+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.10.0\n"
 "X-Domain: flexa-site-migrator\n"
@@ -367,99 +367,99 @@ msgstr ""
 msgid "Could not write the local file."
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:287
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:321
 msgid "I no longer need it"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:288
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:322
 msgid "It's missing a feature I need"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:289
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:323
 msgid "Something isn't working"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:290
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:324
 msgid "It conflicts with another plugin/theme"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:291
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:325
 msgid "It's too difficult to use"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:292
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:326
 msgid "It's affecting performance"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:293
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:327
 msgid "I found a better alternative"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:294
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:328
 msgid "I'm troubleshooting"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:295
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:329
 msgid "Other"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:302
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:336
 msgid "Before you go…"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:303
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:337
 msgid "What made you deactivate this plugin?"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:304
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:338
 msgid "Skip & deactivate"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:305
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:339
 msgid "Cancel"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:306
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:340
 msgid "Deactivate"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:307
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:341
 msgid "Deactivate anyway"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:308
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:342
 msgid "Get help"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:309
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:343
 msgid "Notify me if you add it"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:310
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:344
 msgid "What feature are you looking for?"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:311
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:345
 msgid "What went wrong?"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:312
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:346
 msgid "Which plugin or theme is it conflicting with?"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:313
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:347
 msgid "What was difficult to use?"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:314
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:348
 msgid "What alternative are you using?"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:315
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:349
 msgid "Anything you would like to share?"
 msgstr ""
 
-#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:316
+#: libraries/deactivation-intelligence/src/class-deactivation-intelligence.php:350
 msgid "Optional"
 msgstr ""
 
